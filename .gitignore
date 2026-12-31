@@ -1,0 +1,7 @@
+02_SOURCES/*
+!02_SOURCES/README.md
+07_BACKUPS/*
+!07_BACKUPS/README.md
+.env*
+__pycache__/
+*.zip

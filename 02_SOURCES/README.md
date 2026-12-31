@@ -1,0 +1,1 @@
+Arsip dan cuplikan hanya berada di area audit terisolasi cloud. Untuk reproduksi gunakan SHA dan path dari 03_REFERENCES/EVIDENCE.csv. Simpan LICENSE dan NOTICE di samping sumber, verifikasi ulang integritas. Jangan menjalankan skrip.

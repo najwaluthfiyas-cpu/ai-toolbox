@@ -1,0 +1,13 @@
+errors 0 skills 18
+content-and-conversion PASS
+context-budget PASS
+data-and-documents PASS
+engineering-debug PASS
+integration-and-automation PASS
+project-handoff PASS
+research-evidence PASS
+secure-release PASS
+source-governance PASS
+spatial-motion PASS
+visual-product-design PASS
+web-quality PASS

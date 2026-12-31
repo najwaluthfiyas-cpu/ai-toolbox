@@ -1,0 +1,25 @@
+input/AI-Toolbox-Portable-v1.zip 195f2d62ee408d75dddfb3f381679e76a07030902420b4a66f6c93a6f29db712 24 PASS
+input/Global_AI_Skill_Kit_2026-12-31.zip 5c5bf2fe8d9fc582f38abe8eaf786317b4b90ff136cd337af9e8cc3642604059 12 PASS
+input/Global_Repo_Snapshot_2026-12-31.zip 269e14f8c338838dd04524227bf76d61efbd4d8603a57eb3ce51677a3927bc22 9 PASS
+inventory same True
+DietrichGebert__ponytail__c01848810e99.zip 294 CRC and pin
+symlink archived only web-quality-skills-afa8da942115f2961fdbfa80807ea0b232ff6c00/.gemini/skills
+symlink archived only web-quality-skills-afa8da942115f2961fdbfa80807ea0b232ff6c00/codex/skills
+addyosmani__web-quality-skills__afa8da942115.zip 52 CRC and pin
+agentsmd__agents.md__d001185d792e.zip 69 CRC and pin
+coreyhaines31__marketingskills__47035bbd89c1.zip 1165 CRC and pin
+google-gemini__demolab__19edd061dae1.zip 38 CRC and pin
+hardikpandya__stop-slop__8da1f030185b.zip 9 CRC and pin
+nextlevelbuilder__ui-ux-pro-max-skill__c5bf3c9af749.zip 961 CRC and pin
+content-and-conversion kit identical
+context-budget kit identical
+data-and-documents new
+engineering-debug new
+integration-and-automation new
+project-handoff kit identical
+research-evidence new
+secure-release kit identical
+source-governance kit identical
+spatial-motion kit identical
+visual-product-design kit identical
+web-quality kit identical

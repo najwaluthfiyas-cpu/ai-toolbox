@@ -1,0 +1,251 @@
+{
+  "version": "1.0.0",
+  "max_initial_skills": 3,
+  "policy": "semantic selection; keyword hints not deterministic; no auto-execution",
+  "skills": [
+    {
+      "id": "content-and-conversion",
+      "description": "Menyusun copy, website marketing, informasi produk, SEO/CRO dan konten publik yang natural dan jujur.",
+      "path": "01_SKILLS/content-and-conversion/SKILL.md",
+      "triggers": [
+        "copywriting",
+        "cro",
+        "seo",
+        "landing page",
+        "marketing",
+        "konten",
+        "pemasaran",
+        "deskripsi produk"
+      ],
+      "version": "1.0.0",
+      "sha256": "82ba2ab2da3170de4e58623251527d8cc416e648860c1dc55680ba134c021db3",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "context-budget",
+      "description": "Menekan pemborosan konteks, token dan perubahan kode tanpa mengurangi ketelitian atau tes.",
+      "path": "01_SKILLS/context-budget/SKILL.md",
+      "triggers": [
+        "token",
+        "quota",
+        "context",
+        "scope",
+        "efficiency",
+        "hemat token",
+        "kuota",
+        "konteks",
+        "ringkas"
+      ],
+      "version": "1.0.0",
+      "sha256": "b69b9c26947407fd5c624f671bafe427a614966cfef3f40dcbe9ecdafb640199",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "data-and-documents",
+      "description": "Process spreadsheets, CSV, reports, documents or PDF with deterministic validation and useful handoff.",
+      "path": "01_SKILLS/data-and-documents/SKILL.md",
+      "triggers": [
+        "csv",
+        "excel",
+        "spreadsheet",
+        "pdf",
+        "report",
+        "reconciliation",
+        "document",
+        "rekap",
+        "laporan",
+        "dokumen"
+      ],
+      "version": "1.0.0",
+      "sha256": "15fb51ec7eef30e8ac3f9dcea5f1208fb249fcf26682fe8b05bc03a15b174fa7",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "engineering-debug",
+      "description": "Diagnose code defects, plan small changes, regression-test, and review business logic without rebuilding working code.",
+      "path": "01_SKILLS/engineering-debug/SKILL.md",
+      "triggers": [
+        "bug",
+        "regression",
+        "debug",
+        "invoice",
+        "stock",
+        "code review",
+        "testing",
+        "perbaiki bug",
+        "kesalahan",
+        "stok",
+        "error"
+      ],
+      "version": "1.0.0",
+      "sha256": "6728dfee08237fa5afb264c4d783f97b24620bd623987c9e50282b7ee5f46110",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "integration-and-automation",
+      "description": "Design or test API, MCP, connectors, local automation and cross-agent handoffs with least privilege and failure recovery.",
+      "path": "01_SKILLS/integration-and-automation/SKILL.md",
+      "triggers": [
+        "api",
+        "mcp",
+        "connector",
+        "workflow",
+        "automation",
+        "webhook",
+        "otomasi",
+        "integrasi",
+        "sinkronisasi"
+      ],
+      "version": "1.0.0",
+      "sha256": "92acdd7c4d683a9f937e6c7eb2737e1afa6ad08afc986fa91a1985cad2de0679",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "project-handoff",
+      "description": "Melanjutkan proyek antar sesi dan AI dari checkpoint kecil; proyek tetap terisolasi.",
+      "path": "01_SKILLS/project-handoff/SKILL.md",
+      "triggers": [
+        "handoff",
+        "checkpoint",
+        "transfer",
+        "milestone",
+        "history",
+        "pindah ai",
+        "lanjutkan proyek",
+        "serah terima"
+      ],
+      "version": "1.0.0",
+      "sha256": "9836135051ace1459fd6308110f5e9dc56575d39211e4ddaed8e0d5d10b57c56",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "research-evidence",
+      "description": "Research and compare tools, technical models, business opportunities or scientific evidence; distinguish source facts from inference.",
+      "path": "01_SKILLS/research-evidence/SKILL.md",
+      "triggers": [
+        "research",
+        "riset",
+        "compare",
+        "scientific",
+        "source",
+        "evidence",
+        "penelitian",
+        "studi ilmiah",
+        "bandingkan",
+        "metodologi"
+      ],
+      "version": "1.0.0",
+      "sha256": "e96bc54435a5d599be406c6ddd6575bfe0fa051686eb59b8628c945497f92c46",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "secure-release",
+      "description": "Menjaga data, hak akses, transaksi, publikasi dan akses plugin sebelum perubahan release.",
+      "path": "01_SKILLS/secure-release/SKILL.md",
+      "triggers": [
+        "deploy",
+        "release",
+        "security",
+        "backup",
+        "permission",
+        "rls",
+        "production",
+        "keamanan",
+        "rilis",
+        "izin",
+        "produksi"
+      ],
+      "version": "1.0.0",
+      "sha256": "d2af2d3ff63933135bc9f693aef2fb20234d4ac73b61922079daad5c4929b0a9",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "source-governance",
+      "description": "Mengelola repo/skill eksternal secara aman, versi pin, provenance, lisensi dan uji adopsi.",
+      "path": "01_SKILLS/source-governance/SKILL.md",
+      "triggers": [
+        "repo",
+        "license",
+        "skill audit",
+        "open source",
+        "dependency",
+        "lisensi",
+        "repositori",
+        "perizinan kode"
+      ],
+      "version": "1.0.0",
+      "sha256": "be31941240c886070da7e34d5733ffad799174161f99dd8c866223a03e7d9734",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "spatial-motion",
+      "description": "Canvas spasial 2D/2,5D, motion terukur dan visual interaktif tanpa beban berlebih.",
+      "path": "01_SKILLS/spatial-motion/SKILL.md",
+      "triggers": [
+        "canvas",
+        "pan",
+        "zoom",
+        "2.5d",
+        "3d",
+        "motion",
+        "animation",
+        "kanvas",
+        "animasi",
+        "spasial"
+      ],
+      "version": "1.0.0",
+      "sha256": "6c9b33560f9c018293a58cf6604b232404077cc181c56afed8d670d4b9f1d1f3",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "visual-product-design",
+      "description": "Membuat UI/UX sesuai pengguna, brand, aksesibilitas, desain sistem, dan variasi yang tidak generik.",
+      "path": "01_SKILLS/visual-product-design/SKILL.md",
+      "triggers": [
+        "dashboard",
+        "ux",
+        "ui",
+        "design system",
+        "redesign",
+        "desain",
+        "tampilan",
+        "desain dashboard"
+      ],
+      "version": "1.0.0",
+      "sha256": "4e9b75f35300659a5b32c5743b60dac162a3ea9ccaa0f6e1b5f80c63a2055a40",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    },
+    {
+      "id": "web-quality",
+      "description": "Menguji website/aplikasi web dengan bukti fungsional, performa, aksesibilitas dan regresi.",
+      "path": "01_SKILLS/web-quality/SKILL.md",
+      "triggers": [
+        "accessibility",
+        "responsive",
+        "performance",
+        "pwa",
+        "qa",
+        "website testing",
+        "aksesibilitas",
+        "responsif",
+        "uji website",
+        "performa"
+      ],
+      "version": "1.0.0",
+      "sha256": "a36e3a4ff56dabb8bbef7617958131c5d419d863e5be9554ac1e747e1e6105e3",
+      "scope": "portable-reference",
+      "execution": "instructions-only"
+    }
+  ]
+}

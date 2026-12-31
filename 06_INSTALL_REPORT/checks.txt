@@ -1,0 +1,34 @@
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 /home/agent /workspace/scratch/2e26e13ec275/tmp/home/.codex /home/agent/.agents/skills
+verify PASS 12
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 /home/agent /workspace/scratch/2e26e13ec275/tmp/home/.codex /home/agent/.agents/skills
+conflict content-and-conversion
+conflict prevention PASS
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 /home/agent /workspace/scratch/2e26e13ec275/tmp/home/.codex /home/agent/.agents/skills
+Backup /home/agent/.agents/toolbox-backups/20261231-133000-655266
+rollback PASS 12
+errors 0 skills 6
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 /home/agent /workspace/scratch/2e26e13ec275/tmp/home/.codex /home/agent/.agents/skills
+install PASS 12
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 /home/agent /workspace/scratch/2e26e13ec275/tmp/home/.codex /home/agent/.agents/skills
+verify PASS 12
+errors 0 skills 18
+content-and-conversion user True
+context-budget user True
+data-and-documents user True
+engineering-debug user True
+integration-and-automation user True
+project-handoff user True
+research-evidence user True
+secure-release user True
+source-governance user True
+spatial-motion user True
+visual-product-design user True
+web-quality user True
+test_cases (__main__.ToolboxTest.test_cases) ... ok
+test_no_match (__main__.ToolboxTest.test_no_match) ... ok
+test_registry (__main__.ToolboxTest.test_registry) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK
