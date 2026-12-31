@@ -15,7 +15,7 @@ Debian 13 x86_64 cloud, Codex CLI 0.172.0-alpha.2, Git 2.56.1, Node v24.24.0, Py
 |M4|PASS|12 prompt router dan sapaan negatif, integritas registry, bug penjumlahan, lima kasus otorisasi tiruan, handoff hash, log sintetis dan markup statis.|
 |M4|FAIL|Profil cloud bawaan tidak dapat memulai proses CLI tambahan (read-only, broken pipe). debug prompt-input pada profil kosong terhambat bwrap NETLINK_ROUTE. Sandbox dipertahankan. Peluncur Chromium kehilangan /usr/lib/chromium/chromium.|
 |M4|NOT_TESTED|Pemanggilan eksplisit dan otomatis oleh model, UI interaktif lima ukuran, Windows/WSL, token model, persistensi cloud setelah sesi, audit semua cabang dependensi.|
-|M5|NOT_TESTED remote|Konektor privat mengembalikan 404 untuk najwaluthfiyas-cpu/ai-toolbox saat pengemasan. Tidak ada push ke akun lain. Uji GitHub publik tidak membuktikan akses privat.|
+|M5|PASS GitHub privat|47/47 berkas commit abef2744114db35c2a7fc155b38f71c1e586f286 cocok dengan paket v1.1 setelah dibaca ulang melalui konektor. Router, registry dan seluruh 12 skill tersedia. Lihat HANDOFF.md.|
 
 Log di 06_INSTALL_REPORT. Uji deteksi menggunakan proses sementara tanpa pemanggilan model. 05_EVALS/smoke.py memerlukan rg, Playwright Python serta browser lokal yang sesuai untuk bagian UI. Pemeriksaan statis hanya memeriksa elemen tombol, output, bahasa, fokus, viewport dan judul. Uji otorisasi tidak menyentuh layanan apa pun. Backup uji berada di ~/.agents/toolbox-backups/ pada cloud. Folder cloud sementara, simpan ZIP untuk penggunaan kembali.
 
