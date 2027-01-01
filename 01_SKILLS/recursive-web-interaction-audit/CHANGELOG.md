@@ -1,4 +1,8 @@
 # Changelog — recursive-web-interaction-audit
+## v0.2.4
+- Added native desktop capture preference (1280×720 if stable, 1440×900/1920×1080 only when supported), explicit viewport/stream dimensions/DPR and scaling provenance; no upscaled output labeled native HD.
+- Added route-level render readiness and key visible-image readiness evidence, adaptive bounded dwell/retry, safe diagnosis of slow/blocked/failed/unknown assets, and PARTIAL/BLOCKED closure when visuals remain unreadable. No relaxation of protected-media, privacy, no-write or spending safeguards.
+- Documentation/registry/router only; validator and test bytes unchanged from independently tested code. Live visual readiness/capture behavior remains untested for this amendment.
 ## v0.2.3
 - Independent exact-byte Node v24.24.0 replay at dbaac7a…: 16/16 authored + 5/5 independent boundary tests, exits 0. Metadata validator accepted within scope, live browser/capture proof separate.
 ## v0.2.2

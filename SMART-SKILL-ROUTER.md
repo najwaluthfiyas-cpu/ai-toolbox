@@ -20,4 +20,4 @@ Purpose: use the smallest helpful set of skills from one private, versioned sour
 - API/MCP or workflow: integration-and-automation + secure-release.
 - Reduce wasted context: context-budget + engineering-debug if applicable.
 
-- Deep website interaction/video evidence audit: recursive-web-interaction-audit (candidate v0.2.3) + web-quality + source-governance when appropriate. Use the optional validator only on an authorized local evidence manifest after explicit relevant task; it performs no browser/network actions and does not certify real evidence. Verify version/digest and local scope, do not auto-install or execute unknown code.
+- Deep website interaction/video evidence audit: recursive-web-interaction-audit (candidate v0.2.4) + web-quality + source-governance when appropriate. Use the optional validator only on an authorized local evidence manifest after explicit relevant task; it performs no browser/network actions and does not certify real evidence. Verify version/digest and local scope; apply native-resolution and per-route render-readiness gate before visual judgment, and do not auto-install or execute unknown code.

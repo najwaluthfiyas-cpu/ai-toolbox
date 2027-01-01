@@ -249,7 +249,7 @@
     },
     {
       "id": "recursive-web-interaction-audit",
-      "description": "Deep public/authorized website interaction audit; natural recording, recursive unique controls and sampled groups, scoped evidence, visual/UX/accessibility/performance/SEO/passive security.",
+      "description": "Deep public/authorized website interaction audit; native-resolution recording and route asset-readiness, recursive unique controls and sampled groups, scoped evidence, visual/UX/accessibility/performance/SEO/passive security.",
       "path": "01_SKILLS/recursive-web-interaction-audit/SKILL.md",
       "triggers": [
         "website audit",
@@ -262,11 +262,11 @@
         "recursive controls",
         "portfolio audit"
       ],
-      "version": "0.2.3",
-      "sha256": "9e9f340c2537c54947e953e81728294df78dbaf380623d16480b8ea4104c865b",
+      "version": "0.2.4",
+      "sha256": "59a83c740492e72b34ac13d78c10408bf23bfa09507e9e1d07debc1cb294c82f",
       "scope": "portable-reference",
       "execution": "instructions-only; optional explicitly invoked offline validator",
-      "status": "candidate skill independently reviewed; Node v24.24.0 exact validator 16/16 regression+5/5 independent boundary checks; metadata only, live audit remains separate",
+      "status": "candidate v0.2.4 capture/readiness documentation amended; unchanged metadata validator independently passed Node v24.24.0 16/16 regression + 5/5 boundary at pinned prior code revision; live readiness/recording not verified",
       "tools": [
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs",
