@@ -16,3 +16,8 @@ Semua diaktifkan sebagai teks berdasarkan kebutuhan. Sumber setiap baris adalah 
 |$spatial-motion|Canvas spasial 2D/2,5D, motion terukur dan visual interaktif tanpa beban berlebih.|[spatial-motion](01_SKILLS/spatial-motion/SKILL.md)|
 |$visual-product-design|Membuat UI/UX sesuai pengguna, brand, aksesibilitas, desain sistem, dan variasi yang tidak generik.|[visual-product-design](01_SKILLS/visual-product-design/SKILL.md)|
 |$web-quality|Menguji website/aplikasi web dengan bukti fungsional, performa, aksesibilitas dan regresi.|[web-quality](01_SKILLS/web-quality/SKILL.md)|
+
+## Skill kandidat yang terdaftar
+|Panggilan|Kapan digunakan|Lokasi paket|
+|---|---|---|
+|$recursive-web-interaction-audit|Audit interaksi mendalam/rekaman website berizin, kontrol unik, sampel berulang rekursif, bukti state dan batas. v0.2.1; 14 fixture sintetis inti, belum validasi live penuh.|[Skill](01_SKILLS/recursive-web-interaction-audit/SKILL.md) · [validator offline](01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs)|
