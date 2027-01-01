@@ -1,4 +1,8 @@
 # Changelog — recursive-web-interaction-audit
+## v0.2.3
+- Independent exact-byte Node v24.24.0 replay at dbaac7a…: 16/16 authored + 5/5 independent boundary tests, exits 0. Metadata validator accepted within scope, live browser/capture proof separate.
+## v0.2.2
+- Independent reviewer detected absent or string-valued recording declaration could falsely complete. Previous exact commit combination failed on new regression (13 passed then failure). Strict boolean required, add 2 regression tests, no false promotion. Repaired exact core replay 16/16; later independent Node run verified fix.
 ## v0.2.1
 - Observation: key gallery images may be slow or broken due resource interception. Added adaptive 10–15s visual-readiness window, extension only if actual loading progresses, distinction between failed/blocked and slow. Gentle 80–150px wheel pulses and pauses, no arbitrary runtime padding.
 - Rule remains: never fetch protected music; do not relax media restrictions to obtain a recording. Label altered environment and partial evidence.
