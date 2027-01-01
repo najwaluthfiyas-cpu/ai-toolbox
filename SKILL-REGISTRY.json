@@ -246,6 +246,39 @@
       "sha256": "a36e3a4ff56dabb8bbef7617958131c5d419d863e5be9554ac1e747e1e6105e3",
       "scope": "portable-reference",
       "execution": "instructions-only"
+    },
+    {
+      "id": "recursive-web-interaction-audit",
+      "description": "Deep public/authorized website interaction audit; natural recording, recursive unique controls and sampled groups, scoped evidence, visual/UX/accessibility/performance/SEO/passive security.",
+      "path": "01_SKILLS/recursive-web-interaction-audit/SKILL.md",
+      "triggers": [
+        "website audit",
+        "visual audit",
+        "interaction audit",
+        "screen recording",
+        "rekam website",
+        "audit interaksi",
+        "reference acquisition",
+        "recursive controls",
+        "portfolio audit"
+      ],
+      "version": "0.2.0",
+      "sha256": "fc54e9f10dd2b63bb6e9f652a5dfce91151bdd6e840606565851fd0c59d825f9",
+      "scope": "portable-reference",
+      "execution": "instructions-only; optional explicitly invoked offline validator",
+      "status": "candidate reviewed; 14 authored synthetic validator cases passed; actual browser integration not validated",
+      "tools": [
+        {
+          "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs",
+          "sha256": "988ee07ba0a932f6be1f436a00d659e9965b23d7e2774da5f0c53eb491936a36",
+          "execution": "offline file-only, no network/browser; manual invocation"
+        },
+        {
+          "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.test.mjs",
+          "sha256": "771c79ee3767b65b11bbdf3d661a6ddb0f843e32dc8e7d3d6784ba19b73d6e0f",
+          "execution": "synthetic regression fixture"
+        }
+      ]
     }
   ]
 }
