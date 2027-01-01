@@ -262,8 +262,8 @@
         "recursive controls",
         "portfolio audit"
       ],
-      "version": "0.2.0",
-      "sha256": "fc54e9f10dd2b63bb6e9f652a5dfce91151bdd6e840606565851fd0c59d825f9",
+      "version": "0.2.1",
+      "sha256": "f06d6a311d143e6e0e230582c651035765f84e0dbd7ec24f8316b9f07dc2a0c0",
       "scope": "portable-reference",
       "execution": "instructions-only; optional explicitly invoked offline validator",
       "status": "candidate reviewed; 14 authored synthetic validator cases passed; actual browser integration not validated",
