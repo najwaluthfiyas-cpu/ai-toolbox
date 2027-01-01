@@ -15,6 +15,8 @@ const cases=[
  ["N/A no reason",a=>{a.states[2].status="NOT_APPLICABLE";a.groups[0].applicable_count=2;return a},r=>!r.valid],
  ["missing group",a=>{a.states[0].group_id="absent";return a},r=>!r.valid],
  ["unfrozen",a=>{a.inventory_frozen=false;return a},r=>!r.complete_for_scope],
+ ["visual claim missing",a=>{delete a.claims_visual_recording;return a},r=>!r.valid&&!r.complete_for_scope],
+ ["visual claim string",a=>{a.claims_visual_recording="true";return a},r=>!r.valid&&!r.complete_for_scope],
  ["audio metadata invalid",a=>{a.claims_visual_recording=true;a.video={sha256:"a".repeat(64),bytes:1,duration_seconds:5,audio_streams:1,codec:"h264",fps:25,width:1280,height:720,kind:"ACTUAL_SESSION_RAW",readback_verified:true};return a},r=>!r.valid]
 ];
 let passed=0;for(const [name,mut,check] of cases){assert.ok(check(validateAudit(mut(fixture()))),name);passed++;console.log("PASS "+name)}console.log(passed+"/"+cases.length+" synthetic cases");
