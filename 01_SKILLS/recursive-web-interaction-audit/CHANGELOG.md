@@ -1,4 +1,8 @@
 # Changelog — recursive-web-interaction-audit
+## v0.3.0
+- Added independent axes for static visibility, functional interaction and motion proof; mandatory contiguous raw pre/trigger/settled windows, target-linked intermediate frames, actual action trace, reduced-motion context and bounded retest. Rigid scroll, black cuts, static plateau and nominal fps do not prove motion.
+- Removed arbitrary site-linked legitimate static image CDN host/count gates; retain safe resource type/response/MIME, confirmed static SVG, rights/privacy, no protected audiovisual fetch, no external writes, measured budget limits and honest partial statuses.
+- Added optional offline single-window motion metadata validator and 21 authored synthetic cases; actual Node v24.24.0 21/21 PASS, existing unchanged coverage suite 16/16 PASS. Independent review of new motion validator and live visual behavior remain pending. Tool validates metadata, not actual frames, rights, triggers or movement.
 ## v0.2.4
 - Added native desktop capture preference (1280×720 if stable, 1440×900/1920×1080 only when supported), explicit viewport/stream dimensions/DPR and scaling provenance; no upscaled output labeled native HD.
 - Added route-level render readiness and key visible-image readiness evidence, adaptive bounded dwell/retry, safe diagnosis of slow/blocked/failed/unknown assets, and PARTIAL/BLOCKED closure when visuals remain unreadable. No relaxation of protected-media, privacy, no-write or spending safeguards.
