@@ -1,4 +1,7 @@
 # Changelog — recursive-web-interaction-audit
+## v0.3.2
+- Docs-only clarification after an extension-only image interception rule caused legitimate page-selected image optimizer resources to be denied, leaving a partially impaired visual audit. Extensionless and encoded site-selected optimizer/CDN GETs must be assessed by image request context, trusted decoded source provenance and actual safe image type/MIME, not by filename extension or arbitrary CDN host/count cap.
+- Preserve the no-proxy/SSRF/private-target, safe redirect, signed-query redaction, protected AV no-fetch, privacy and no-write gates. Log sanitized denial and image outcomes; one bounded retest after the demonstrated permission-safe fix, remaining impairments explicitly PARTIAL/BLOCKED. No new validator changes or regression execution; prior exact validator evidence remains separate from live readiness and motion.
 ## v0.3.1
 - Independent review of v0.3.0 found NO_MOTION_OBSERVED could pass a late-start interval and contradictory NONE/static/rigid flags; raw duration boundary also not enforced. Preserve failures; corrected no-motion interval must start at observed trigger and cover predeclared duration, kind/flags must agree, both positive observation claims require finite positive raw duration bounding all frame PTS.
 - Added ten authored synthetic regression/boundary cases, including the three independently identified counterexamples; actual Node v24.24.0 31/31 motion cases and unchanged coverage 16/16 pass. Independent re-review of repaired bytes and actual live evidence pending.

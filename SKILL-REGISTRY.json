@@ -262,11 +262,11 @@
         "recursive controls",
         "portfolio audit"
       ],
-      "version": "0.3.1",
-      "sha256": "938050acc8cb99982565d8980721ffdaaf68932ef8bfa58165353296346197b3",
+      "version": "0.3.2",
+      "sha256": "5d24239bdaca86d7e0511b18fcdd2f333a0f3047e755deb75c9d936a4a66e3a2",
       "scope": "portable-reference",
       "execution": "instructions-only; optional explicitly invoked offline validator",
-      "status": "candidate v0.3.1; independent v0.3.0 review found motion metadata gaps, repaired authored Node tests 31/31 + unchanged coverage 16/16; independent repair verification pending; actual motion/frame/rights verification separate",
+      "status": "candidate v0.3.2 docs-only extensionless/site optimizer image provenance amendment; unchanged v0.3.1 motion metadata code authored Node 31/31 + coverage 16/16; previous independent review separate; no new validator tests; live asset/motion evidence separate",
       "tools": [
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs",
