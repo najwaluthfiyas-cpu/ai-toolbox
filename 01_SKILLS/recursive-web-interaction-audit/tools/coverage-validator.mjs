@@ -12,6 +12,7 @@ function validateAudit(a) {
   const nonempty = x => typeof x === "string" && x.trim().length > 0;
   if (!a || typeof a !== "object" || Array.isArray(a)) return {valid:false,complete_for_scope:false,errors:["root must be an object"]};
   if (!nonempty(a.scope_id) || !nonempty(a.scope_revision)) errors.push("scope_id and scope_revision required");
+  if (typeof a.claims_visual_recording !== "boolean") errors.push("claims_visual_recording must be an explicit boolean");
   if (a.inventory_frozen !== true) warnings.push("inventory is not frozen");
   const states = Array.isArray(a.states) ? a.states : [];
   const groups = Array.isArray(a.groups) ? a.groups : [];
