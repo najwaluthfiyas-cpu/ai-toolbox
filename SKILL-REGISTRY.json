@@ -262,20 +262,20 @@
         "recursive controls",
         "portfolio audit"
       ],
-      "version": "0.2.1",
-      "sha256": "f06d6a311d143e6e0e230582c651035765f84e0dbd7ec24f8316b9f07dc2a0c0",
+      "version": "0.2.3",
+      "sha256": "9e9f340c2537c54947e953e81728294df78dbaf380623d16480b8ea4104c865b",
       "scope": "portable-reference",
       "execution": "instructions-only; optional explicitly invoked offline validator",
-      "status": "candidate reviewed; 14 authored synthetic validator cases passed; actual browser integration not validated",
+      "status": "candidate skill independently reviewed; Node v24.24.0 exact validator 16/16 regression+5/5 independent boundary checks; metadata only, live audit remains separate",
       "tools": [
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs",
-          "sha256": "988ee07ba0a932f6be1f436a00d659e9965b23d7e2774da5f0c53eb491936a36",
+          "sha256": "59c501fd919f630aa52b5fcdb8033bcfc0775fc5dbbf72ba80a0668872a1c9bf",
           "execution": "offline file-only, no network/browser; manual invocation"
         },
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.test.mjs",
-          "sha256": "771c79ee3767b65b11bbdf3d661a6ddb0f843e32dc8e7d3d6784ba19b73d6e0f",
+          "sha256": "54d3de089b98db79046a3f7d1e4047e80f0fcb70a3efa9459eaf5f3949f2f7c1",
           "execution": "synthetic regression fixture"
         }
       ]
