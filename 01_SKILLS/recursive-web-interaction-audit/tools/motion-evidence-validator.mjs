@@ -44,6 +44,7 @@ export function validateMotionEvidence(a) {
   if (!motionKinds.has(a.motion_kind)) errors.push("invalid motion kind");
   if (a.black_cut_only !== false) errors.push("black cut only or unknown cannot establish motion observation");
   if (a.audio_streams !== 0) errors.push("raw silent video must have zero audio streams");
+  if (!finite(a.raw_duration_ms) || a.raw_duration_ms <= 0) errors.push("raw_duration_ms must be finite and positive");
   for (const k of ["raw_sha256","action_log_sha256"]) if (!hex(a[k])) errors.push("missing/invalid " + k);
   for (const k of ["frame_evidence_ref","trigger_ref","reviewer_ref","route_readiness_ref"]) if (!nonempty(a[k])) errors.push("missing " + k);
   for (const k of ["raw_width","raw_height","viewport_width","viewport_height"]) if (!Number.isInteger(a[k]) || a[k] <= 0) errors.push("invalid " + k);
@@ -54,6 +55,7 @@ export function validateMotionEvidence(a) {
     errors.push("frame PTS must be finite, nonnegative, strictly increasing");
   } else {
     if (!Number.isInteger(a.frame_count) || a.frame_count !== pts.length) errors.push("frame_count mismatches actual PTS list");
+    if (!finite(a.raw_duration_ms) || pts.at(-1) > a.raw_duration_ms) errors.push("frame PTS exceeds declared raw duration");
     fps = (pts.length - 1) * 1000 / (pts.at(-1) - pts[0]);
     maxGap = pts.slice(1).reduce((m,x,i) => Math.max(m,x-pts[i]),0);
     if (fps < 23.9 || maxGap > 100) errors.push("motion window has insufficient decoded frame cadence or a PTS gap >100ms");
@@ -74,7 +76,10 @@ export function validateMotionEvidence(a) {
   } else {
     if (a.target_movement_verified !== false || !["NONE","STATIC_CHANGE","RIGID_SCROLL"].includes(a.motion_kind) || !Array.isArray(intermediate) || intermediate.length !== 0) errors.push("NO_MOTION_OBSERVED requires no verified target motion and no intermediate-motion claims");
     if (!nonempty(a.observation_scope_reason)) errors.push("NO_MOTION_OBSERVED requires eligible observation scope, not source-wide absence");
-    if (!finite(a.expected_observation_ms) || a.expected_observation_ms < 1000 || !finite(a.effect_end_ms-a.trigger_ms) || a.effect_end_ms-a.trigger_ms < a.expected_observation_ms) errors.push("NO_MOTION_OBSERVED requires a completed predeclared >=1000ms eligible observation window");
+    if (a.effect_start_ms !== a.trigger_ms || !finite(a.expected_observation_ms) || a.expected_observation_ms < 1000 || !finite(a.effect_end_ms-a.effect_start_ms) || a.effect_end_ms-a.effect_start_ms < a.expected_observation_ms) errors.push("NO_MOTION_OBSERVED requires a complete predeclared >=1000ms interval beginning at the actual trigger");
+    const kindFlags = {NONE:[false,false],STATIC_CHANGE:[true,false],RIGID_SCROLL:[false,true]};
+    const flags = Object.hasOwn(kindFlags,a.motion_kind) ? kindFlags[a.motion_kind] : null;
+    if (!flags || a.static_change_only !== flags[0] || a.rigid_translation_only !== flags[1]) errors.push("NO_MOTION_OBSERVED motion kind/flags must be mutually consistent; mixed/unknown is partial");
   }
   return finish(a.status, {decoded_pts_fps:fps, max_pts_gap_ms:maxGap, pre_trigger_ms:pre, post_effect_ms:post});
 }

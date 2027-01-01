@@ -1,4 +1,7 @@
 # Changelog — recursive-web-interaction-audit
+## v0.3.1
+- Independent review of v0.3.0 found NO_MOTION_OBSERVED could pass a late-start interval and contradictory NONE/static/rigid flags; raw duration boundary also not enforced. Preserve failures; corrected no-motion interval must start at observed trigger and cover predeclared duration, kind/flags must agree, both positive observation claims require finite positive raw duration bounding all frame PTS.
+- Added ten authored synthetic regression/boundary cases, including the three independently identified counterexamples; actual Node v24.24.0 31/31 motion cases and unchanged coverage 16/16 pass. Independent re-review of repaired bytes and actual live evidence pending.
 ## v0.3.0
 - Added independent axes for static visibility, functional interaction and motion proof; mandatory contiguous raw pre/trigger/settled windows, target-linked intermediate frames, actual action trace, reduced-motion context and bounded retest. Rigid scroll, black cuts, static plateau and nominal fps do not prove motion.
 - Removed arbitrary site-linked legitimate static image CDN host/count gates; retain safe resource type/response/MIME, confirmed static SVG, rights/privacy, no protected audiovisual fetch, no external writes, measured budget limits and honest partial statuses.

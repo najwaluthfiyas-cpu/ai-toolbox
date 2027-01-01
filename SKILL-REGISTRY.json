@@ -262,11 +262,11 @@
         "recursive controls",
         "portfolio audit"
       ],
-      "version": "0.3.0",
-      "sha256": "5cc6b7a06bfe4aadb452b089b6d59d6380deb7d7e0b4e633c0d918392a302f72",
+      "version": "0.3.1",
+      "sha256": "938050acc8cb99982565d8980721ffdaaf68932ef8bfa58165353296346197b3",
       "scope": "portable-reference",
       "execution": "instructions-only; optional explicitly invoked offline validator",
-      "status": "candidate v0.3.0; authored motion metadata Node tests 21/21 and unchanged coverage regressions 16/16; prior independent coverage 5/5; actual motion/frame/rights verification remains separate",
+      "status": "candidate v0.3.1; independent v0.3.0 review found motion metadata gaps, repaired authored Node tests 31/31 + unchanged coverage 16/16; independent repair verification pending; actual motion/frame/rights verification separate",
       "tools": [
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs",
@@ -280,12 +280,12 @@
         },
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/motion-evidence-validator.mjs",
-          "sha256": "06af1cd18daac716ebfb8d69902b50d96781b8431b9f24ea481b77228585a46f",
+          "sha256": "fce94fd7384f0c5b61c12991f8119c58021eb2acf187a7d133e2296b30117026",
           "execution": "offline metadata-only; no network/browser; manual invocation"
         },
         {
           "path": "01_SKILLS/recursive-web-interaction-audit/tools/motion-evidence-validator.test.mjs",
-          "sha256": "b65f94287af681e40087e51b52f2af0c6687f3172cbc354e613c49c44c5e3979",
+          "sha256": "f027fb4a5e6e8163b31bb201dfb67e8224fe925da8ceedd0ccf473d42188d6a4",
           "execution": "synthetic regression fixture"
         }
       ]

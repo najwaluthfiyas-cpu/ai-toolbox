@@ -20,4 +20,4 @@ Semua diaktifkan sebagai teks berdasarkan kebutuhan. Sumber setiap baris adalah 
 ## Skill kandidat yang terdaftar
 |Panggilan|Kapan digunakan|Lokasi paket|
 |---|---|---|
-|$recursive-web-interaction-audit|Audit interaksi mendalam/rekaman website berizin, kontrol unik, sampel berulang rekursif, bukti state dan batas. v0.3.0; bukti motion kontinu terpisah dari fungsi/statis. 21/21 tes sintetis metadata motion dan 16/16 regresi coverage di Node; 5/5 uji independen coverage terdahulu, bukan validasi live.|[Skill](01_SKILLS/recursive-web-interaction-audit/SKILL.md) · [validator offline](01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs)|
+|$recursive-web-interaction-audit|Audit interaksi mendalam/rekaman website berizin, kontrol unik, sampel berulang rekursif, bukti state dan batas. v0.3.1; bukti motion kontinu terpisah dari fungsi/statis; koreksi tiga batas metadata. 31/31 tes sintetis metadata motion dan 16/16 regresi coverage di Node; verifikasi independen perbaikan dan live masih terpisah.|[Skill](01_SKILLS/recursive-web-interaction-audit/SKILL.md) · [validator offline](01_SKILLS/recursive-web-interaction-audit/tools/coverage-validator.mjs)|
