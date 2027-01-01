@@ -1,0 +1,12 @@
+# Changelog — recursive-web-interaction-audit
+## v0.2.1
+- Observation: key gallery images may be slow or broken due resource interception. Added adaptive 10–15s visual-readiness window, extension only if actual loading progresses, distinction between failed/blocked and slow. Gentle 80–150px wheel pulses and pauses, no arbitrary runtime padding.
+- Rule remains: never fetch protected music; do not relax media restrictions to obtain a recording. Label altered environment and partial evidence.
+- Registry and SHA-256 updated, actual live browser experience still needs independent validation.
+## v0.2.0
+- Three independent reviewers expanded capture timing and QA, nested state/sample coverage, visual/UX and business impact, locale, accessibility, field/lab performance, safe forms, SEO/passive header checks, rights/permissions, provenance and feedback loop.
+- Added offline Node coverage manifest validator and 14 authored regression cases. Core logic was replayed in a JavaScript isolate 14/14; not an independent blind benchmark and not proof of browser/CLI integration. No paid service, network actions, browser clicks, consent changes or external uploads performed by the validator.
+## v0.1.0
+- Initial human-readable recursive interaction procedure and minimum three representative items per repeated equivalent group; unique-state coverage and explicit safety/evidence gates.
+## Update policy
+Record material user/reviewer feedback and source version, actual observed failure and affected scope, one targeted change, test against frozen regressions plus new independent fixtures, and pin new hashes; preserve previous versions. Do not change rubric retroactively or mark a site complete when applicable untested states remain. Never expose owner-specific video/source data in this public package.
