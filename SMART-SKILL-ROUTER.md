@@ -19,3 +19,5 @@ Purpose: use the smallest helpful set of skills from one private, versioned sour
 - Transfer AI work: project-handoff + context-budget.
 - API/MCP or workflow: integration-and-automation + secure-release.
 - Reduce wasted context: context-budget + engineering-debug if applicable.
+
+- Deep website interaction/video evidence audit: recursive-web-interaction-audit (candidate v0.2.1) + web-quality + source-governance when appropriate. Use the optional validator only on an authorized local evidence manifest after explicit relevant task; it performs no browser/network actions and does not certify real evidence. Verify version/digest and local scope, do not auto-install or execute unknown code.
