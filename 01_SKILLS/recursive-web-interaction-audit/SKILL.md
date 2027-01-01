@@ -1,0 +1,42 @@
+---
+name: recursive-web-interaction-audit
+description: Audit public websites or authorized application demos through deliberate browser interactions, recursively sampling repeated controls and recording real visual/state evidence without unsafe actions.
+version: 0.1.0
+---
+
+# Recursive web interaction audit
+
+Use this skill for deep UX reference acquisition, visual walkthroughs, and evidence-backed interaction audits. It complements web-quality (functional quality/performance/accessibility), source-governance (rights), and visual-product-design (design adaptation). Do not use this workflow as permission to scrape restricted services, access private accounts, reproduce media, or perform real transactions. Start from the user's authorized scope.
+
+## 1. Preflight and scope
+- Identify intended environment, exact public URL or authorized local demo, version/date, user journey, device(s), recording destination, rights, privacy and spending constraints. Use an isolated browser/profile; never capture unrelated tabs or personal data. Stop at CAPTCHA/login/paywall/explicit access restriction; don't bypass. Do not fetch or reconstruct protected music. Before navigation, prevent audio/video media fetch where necessary; if safe capture cannot be verified, stop or use allowed still/text observations only. Do not relax protections merely to obtain a video.
+- Define critical journeys and expected routes/interaction types. List every unique applicable control family; discover additional controls while auditing. Scope is not minutes or page count. Use authorized tools, never install or pay without applicable permission. Preserve user device preferences; avoid disrupting their activity.
+- Distinguish source seen, direct interaction, recording verified, and complete-for-scope. Text or HTML inspection is not video, an award entry isn't a unique website, and a recording alone is not a successful interaction test.
+
+## 2. Deliberate human-readable exploration
+1. Start with stable first viewport and readable identity, value proposition, navigation. Pause long enough for content to be read and animation to settle. Use small gradual wheel/scroll segments, with pauses at each important viewport. Move pointer smoothly to the actual control, pause before hover or click, use native input action; don't jump programmatically past motion unless separately recorded as a diagnostic.
+2. At each viewport, inspect visible and revealed controls: buttons, links, cards, menu/dropdown, hover/focus, swipe/drag/carousel, sticky elements, tabs, filter/search, accordion, modal, close/back, zoom, embedded controls, keyboard and touch where supported. Include hidden controls that are intentionally revealed by a safe interaction, not private state or hidden endpoints.
+3. For each unique behavior group, test all unique controls. For repeated equivalent items in the same component/placeholder, sample at least min(3, group_size), selecting first, middle, last or different categories/states. If a distinct route, role, feature, content pattern, price logic, consent/state or failure differs, split the group and test relevant variants; a failure or mismatch expands the sample. Never include unsafe actions in the sample denominator as tested.
+4. Follow each safe destination or submenu recursively. Re-inventory controls there and apply the same sampling rule. Test one meaningful alternative and back/close/reset path per branch; verify restored page/category/filter/scroll/focus when observable. Maintain a visited-state key: canonical URL + relevant UI state + component behavior + viewport/device + role (authorized only). Do not endlessly repeat equivalent destinations or infinite scroll; cap by meaningful states, document unresolved branches for another session. Retain original route IDs and sample denominator.
+5. For each action, record initial visible state; exact action/timestamp; expected and actual response; visible end state; URL/route if applicable; before/after evidence; back/recovery; and observation limits. If a button changes color only, don't infer backend completion. Avoid meaningless cursor movement, loader-only runs, rapid cuts, or static montages labeled as live recording.
+6. Separate safe read-only paths from external side effects: don't submit actual inquiries/orders, purchase, reserve, send messages, log in, edit, upload, download unlicensed content, grant permissions, or try destructive/security-sensitive controls. Stop if a hover/input sends data or opens unverified third-party sensitive content. Record blocked/skipped reason; never claim those functions work. On owned synthetic demos, exercise only explicitly approved actions and fixtures.
+
+## 3. Evaluate beyond visible clicks
+- UX: can a new visitor understand the offer, locate an item, compare, navigate back, seek help, and reach an appropriate CTA? Identify hierarchy, readability, content, conversion friction and actual interaction. Visual/motion analysis: entry/exit, pacing, easing, direction, orientation, stable identity, interruptions, load/failure states; do not infer source code or technology from appearance.
+- Responsive/accessibility: chosen desktop and mobile widths, keyboard navigation, visible focus, meaningful labels, contrast, zoom/reflow, dialog behavior, touch, reduced motion and error messaging. Emulation is not a physical device test. Apply WCAG 2.2 and relevant WAI-ARIA patterns, but no conformance claim from a partial walkthrough.
+- Performance: observe loading, interactivity and layout stability; measure with available authorized instrumentation where appropriate. Core Web Vitals LCP/INP/CLS field pass thresholds 2.5s/200ms/0.1 at p75, separately desktop/mobile; a lab session or video cannot certify field data. Check no-motion/no-media, slow/fail/empty/reset states when safe.
+- Business relevance: distinguish what is beautiful, functional, useful and commercially applicable. Distill an abstract technique and design an original alternative; don't extract/copy source assets, code, logos, fonts or recognizable composition, or publish raw evidence.
+
+## 4. Evidence format and QA gate
+Record one row per unique applicable state:
+`site_id, route, environment, viewport, group_id, control_id, sample_idx, group_size, state_before, action, t_start, t_end, expected, actual, route_after, back_result, evidence_ref, status, reason, rights_scope`.
+Status: OBSERVED_PASS, OBSERVED_FAIL, PARTIAL, BLOCKED, NOT_TESTED, NOT_APPLICABLE, TEXT_ONLY. Mark N/A only with concrete reason. User safety/rights/cost restrictions override coverage; preserve every untested item.
+Coverage = (unique observed pass + fail) / all unique applicable planned/observed states; block/partial/not-tested remain in denominator. Functional success = observed pass / (pass+fail) only. Report both, group sample sizes, device caveats, exact denominator revision and URL/state dedup. COMPLETE_FOR_SCOPE only if all applicable scoped states observed and no unresolved blockers; it is not proof of global product readiness.
+Raw recording must be actual browser session. Exact file name, date, size, SHA256, duration, resolution/fps/codec, no audio stream where required; verify decode at beginning/middle/end and meaningful transitions and timestamp log. If loader-only or route fails, label PARTIAL/BLOCKED, never WOW. Keep private raw separate from selected derivative; clip source hash and source start/end, derivative hash. Any added pointer indicator must be explicitly labeled derivative, not presented as physical native pointer in raw. No sensitive data or source media in public repo. Only archive and clean with authorized rights and readback.
+Deliver an evidence-backed coverage matrix, exact recording or limitations, timestamped observations, candidate reusable design principles and test gates. Independent reviewer samples all material failures and at least two meaningful flows; not automatic certification. Abort on rights/privacy/cost/stop, and park retry if tools or target fail.
+
+## References
+- https://playwright.dev/docs/actions, https://playwright.dev/docs/test-assertions, https://playwright.dev/docs/videos, https://playwright.dev/docs/emulation
+- https://www.w3.org/TR/WCAG22/, https://www.w3.org/WAI/ARIA/apg/
+- https://web.dev/articles/vitals
+These references guide evidence and quality; their content is not reproduced. This skill is an original procedural candidate; independent evaluation on authorized fixtures is required before claiming operational validation.
